@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Olá, eu sou o João Pedro
 
-<!--
-**Shynj0/Shynj0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Desenvolvedor apaixonado por tecnologia e aprendizado contínuo.  
+Atualmente focado em construir aplicações escaláveis e eficientes, explorando boas práticas de desenvolvimento e arquitetura de software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Tecnologias & Ferramentas
+- **Linguagens:** JavaScript | TypeScript  
+- **Back-end:** Node.js | Express  
+- **Banco de Dados:** MongoDB | PostgreSQL  
+- **Front-end:** HTML5 | CSS3  
+
+---
+
+## 📈 O que estou buscando
+- Aperfeiçoar minhas habilidades em desenvolvimento back-end  
+- Contribuir com projetos open source  
+- Expandir meu conhecimento em arquitetura de sistemas e cloud  
+
+---
+
+## 📬 Como me encontrar
+- GitHub: [@Shynj0](https://github.com/Shynj0)  
+- LinkedIn: *(adicione seu link aqui)*  
+
+---
+⭐ Se curtir algum projeto, não esquece de deixar uma **estrela**!
