@@ -23,6 +23,7 @@ Atualmente focado em construir aplicações escaláveis e eficientes, explorando
 ## 📬 Como me encontrar
 - GitHub: [@Shynj0](https://github.com/Shynj0)  
 - LinkedIn: *[João Anjos](https://www.linkedin.com/in/joão-pedro-anjos)*  
+- Email: *[joaoanjoswork@gmail.com](joaoanjoswork@gmail.com)*  
 
 ---
 ⭐ Se curtir algum projeto, não esquece de deixar uma **estrela**!
